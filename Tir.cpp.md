@@ -1,4 +1,4 @@
-    #include "Tir.h"
+       #include "Tir.h"
 
     Tir::Tir(string nomTexture)
     {
@@ -42,21 +42,21 @@
         switch(vitesse)
         {
         case 1:
-            m_vitesse = 0.006;
+            m_vitesse = 0.005;
             break;
         case 2:
-            m_vitesse = 0.004;
+            m_vitesse = 0.003;
             break;
         case 3:
-            m_vitesse = 0.002;
+            m_vitesse = 0.001;
             break;
         }
 
-        int posX_2 = posTour.x + (texture_Tour.getSize().x / 2);
-        int posY_2 = posTour.y + (texture_Tour.getSize().y / 2);
+        int posX = posTour.x + (texture_Tour.getSize().x / 2);
+        int posY = posTour.y + (texture_Tour.getSize().y / 2);
 
-        float valX = posEnnemi.x - (posTour.x + (texture_Tour.getSize().x / 2));
-        float valY = posEnnemi.y - (posTour.y + (texture_Tour.getSize().y / 2));
+        float valX = posEnnemi.x - posX;
+        float valY = posEnnemi.y - posY;
 
         if(valX > valY)
         {
@@ -107,7 +107,7 @@
 
             m_tirer = true;
 
-            m_tir.setPosition(posX_2, posY_2);
+            m_tir.setPosition(posX, posY);
 
             if(valX < -1)
             {
@@ -159,6 +159,5 @@
             m_tirer = false;
         }
     }
-
 
 
