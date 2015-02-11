@@ -1,4 +1,4 @@
-       #include "Tir.h"
+    #include "Tir.h"
 
     Tir::Tir(string nomTexture)
     {
